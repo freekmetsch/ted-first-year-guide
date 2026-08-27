@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prepare for your first week at HU. A guide for first-year Teacher Education students in English 1b and Spanish, 2026–2027.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#203b39">
+  <link rel="icon" href="data:,">
+  <meta property="og:title" content="Your first week at HU">
+  <meta property="og:description" content="Learning Team · English 1b & Spanish · 2026–2027. Prepare for class and check your first-week timetable.">
+  <meta property="og:type" content="website">
+  <title>Your first week at HU · English 1b & Spanish</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f5ef;
+      --white: #fffefa;
+      --ink: #203b39;
+      --text: #293b3a;
+      --muted: #5d6862;
+      --line: #d8ddd2;
+      --accent: #a13e26;
+      --soft: #edf0e6;
+      --warm: #f6e9df;
+      --blue: #e8eef5;
+      --radius: 15px;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--paper); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    button, input { font: inherit; }
+    button, label { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #ae4b2d; outline-offset: 5px; }
+    .skip { position: absolute; left: 20px; top: -90px; z-index: 10; padding: 10px 18px; background: white; }
+    .skip:focus { top: 12px; }
+    .wrap { max-width: 1120px; margin: auto; padding-inline: 32px; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 24px; border-bottom: 1px solid var(--line); }
+    .wordmark { font-size: 14px; font-weight: 700; letter-spacing: .05em; }
+    .edition { font-size: 13px; color: var(--muted); }
+    .hero { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 64px; padding-block: 58px 48px; }
+    .eyebrow { margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2 { color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+    h1 { font-size: clamp(40px, 5.5vw, 65px); line-height: 1.07; letter-spacing: -.045em; margin-bottom: 24px; }
+    h2 { font-size: 36px; line-height: 1.15; letter-spacing: -.025em; margin-bottom: 13px; }
+    h3 { font-size: 18px; line-height: 1.4; margin-bottom: 7px; }
+    .intro { max-width: 36em; margin-bottom: 0; color: var(--muted); }
+    .meeting { background: var(--ink); color: #fcfcf2; padding: 30px; border-radius: var(--radius); }
+    .meeting .eyebrow { color: #e6d294; margin-bottom: 16px; }
+    .meeting h2 { color: inherit; font-size: 30px; margin-bottom: 12px; }
+    .meeting-time { font-size: 25px; font-weight: 650; letter-spacing: -.02em; margin-bottom: 10px; }
+    .meeting p:last-child { margin-bottom: 0; color: #d5dfd6; font-size: 14px; }
+    .meeting a { color: #fff0bd; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 26px; border-block: 1px solid var(--line); padding-block: 16px; font-size: 15px; }
+    nav a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .programme-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 26px; }
+    .programme-bar fieldset { border: 0; margin: 0; padding: 0; }
+    .programme-bar legend { font-weight: 650; font-size: 14px; margin-bottom: 10px; }
+    .programme-options { display: flex; flex-wrap: wrap; gap: 7px; }
+    .programme-options label { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 8px 16px; font-size: 14px; cursor: pointer; background: var(--white); }
+    .programme-options label:has(input:checked) { background: var(--ink); color: white; border-color: var(--ink); }
+    input[type="radio"], input[type="checkbox"] { accent-color: var(--ink); }
+    .programme-options input { margin: 0; width: 15px; height: 15px; }
+    .programme-options input:checked { accent-color: white; }
+    .programme-note { color: var(--muted); font-size: 13px; margin: 23px 0 0; }
+    .section { padding-block: 48px; border-bottom: 1px solid var(--line); }
+    .section-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 22px; margin-bottom: 24px; }
+    .section-heading p { color: var(--muted); margin-bottom: 0; max-width: 44em; }
+    .progress { flex-shrink: 0; padding-top: 5px; min-width: 130px; text-align: right; }
+    .progress output { display: block; font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+    progress { display: block; width: 130px; height: 5px; border: 0; border-radius: 4px; overflow: hidden; background: var(--line); accent-color: var(--ink); }
+    progress::-webkit-progress-bar { background: var(--line); }
+    progress::-webkit-progress-value { background: var(--ink); }
+    .task { border: 1px solid var(--line); background: var(--white); border-radius: 12px; margin-block: 10px; overflow: clip; }
+    .task > summary { list-style: none; display: flex; align-items: center; gap: 17px; padding: 21px 23px; cursor: pointer; }
+    .task > summary::-webkit-details-marker { display: none; }
+    .task > summary::after { content: "+"; margin-left: auto; color: var(--muted); font-size: 25px; font-weight: 300; }
+    .task[open] > summary::after { content: "−"; }
+    .task > summary:hover { background: #f2f3ed; }
+    .step { flex: 0 0 33px; font-size: 13px; color: var(--accent); font-weight: 700; }
+    .task-title { display: block; font-size: 17px; color: var(--ink); font-weight: 650; }
+    .task-hint { display: block; margin-top: 3px; font-size: 14px; color: var(--muted); }
+    .task-status { margin-left: auto; color: #355c36; font-weight: 650; font-size: 12px; }
+    .task-status:empty { display: none; }
+    .task.complete { border-color: #a5b998; }
+    .task-body { padding: 0 30px 24px 73px; max-width: 900px; }
+    .task-body p { margin-bottom: 13px; }
+    ol, ul { padding-left: 23px; margin-block: 0 18px; }
+    li { padding-left: 3px; margin-bottom: 8px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-block: 18px; }
+    .button-link { display: inline-block; padding: 9px 15px; border: 1px solid #b3c0b1; border-radius: 7px; color: var(--ink); background: var(--soft); font-size: 14px; font-weight: 650; text-decoration: none; }
+    .button-link:hover { background: #e1e7d7; }
+    .fine { font-size: 13px; color: var(--muted); }
+    .note { border-left: 3px solid #c87550; background: var(--warm); padding: 15px 19px; margin-block: 20px; border-radius: 0 8px 8px 0; }
+    .note p:last-child { margin-bottom: 0; }
+    .done { display: flex; align-items: flex-start; gap: 10px; border-top: 1px solid var(--line); margin-top: 21px; padding-top: 16px; color: var(--ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+    .done input { width: 19px; height: 19px; flex-shrink: 0; margin: 2px 0 0; }
+    blockquote { margin: 14px 0; padding: 16px 20px; border-radius: 8px; background: var(--soft); font-size: 15px; overflow-wrap: anywhere; }
+    .template { font-size: 14px; overflow-wrap: anywhere; }
+    .dutch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 25px; }
+    .info-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); padding: 25px; }
+    .info-card p:last-child { margin-bottom: 0; }
+    .dutch-grid .eyebrow { margin-bottom: 8px; }
+    .more { margin-top: 22px; }
+    .more > summary { color: var(--ink); font-size: 15px; font-weight: 650; cursor: pointer; padding: 8px 0; }
+    .more > div { padding-top: 12px; }
+    .more ul { margin-bottom: 0; }
+    .schedule-note { max-width: 48em; color: var(--muted); }
+    .day { margin-top: 30px; }
+    .day > h3 { font-size: 18px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+    .lesson { display: grid; grid-template-columns: 143px 1fr 135px; gap: 20px; padding: 20px 12px; border-bottom: 1px solid var(--line); }
+    .lesson-time { font-variant-numeric: tabular-nums; font-weight: 650; font-size: 15px; color: var(--ink); }
+    .lesson h4 { font-size: 16px; line-height: 1.4; margin: 0 0 4px; }
+    .lesson p { font-size: 14px; margin: 4px 0 0; color: var(--muted); }
+    .lesson-location { text-align: right; font-size: 14px; }
+    .lesson-location a { display: inline-block; padding-block: 2px; }
+    .tag { display: inline-block; font-size: 11px; font-weight: 650; padding: 2px 8px; border-radius: 4px; background: var(--soft); color: #36523a; margin-top: 7px; }
+    .tag.english { background: var(--blue); color: #345171; }
+    .tag.spanish { background: var(--warm); color: #82371f; }
+    .lesson.ours { margin-top: 7px; border: 1px solid #a9b89b; border-radius: 8px; background: var(--soft); }
+    .lesson details { margin-top: 9px; font-size: 14px; }
+    .lesson summary { cursor: pointer; color: var(--accent); }
+    .help { display: flex; gap: 40px; justify-content: space-between; align-items: center; padding-block: 32px; }
+    .help h2 { font-size: 28px; }
+    .help p { margin-bottom: 0; max-width: 42em; color: var(--muted); font-size: 15px; }
+    footer { padding-block: 24px 36px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+    footer p { margin-bottom: 6px; }
+    .quiet-button { border: 1px solid var(--line); border-radius: 7px; background: transparent; color: var(--ink); font-size: 13px; padding: 9px 14px; cursor: pointer; }
+    .footer-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    @media (max-width: 760px) {
+      .wrap { padding-inline: 22px; }
+      .hero { grid-template-columns: 1fr; gap: 28px; padding-block: 34px; }
+      h1 { max-width: 9em; }
+      .meeting { padding: 25px; }
+      .section { padding-block: 35px; }
+      .dutch-grid { grid-template-columns: 1fr; }
+      .section-heading { flex-direction: column; gap: 15px; }
+      .progress { display: flex; gap: 12px; align-items: center; text-align: left; padding-top: 0; }
+      .progress output { margin: 0; }
+      .task > summary { padding: 17px 16px; gap: 10px; }
+      .step { flex-basis: 23px; font-size: 12px; }
+      .task-body { padding: 2px 21px 22px; }
+      .task-title { font-size: 16px; }
+      .task-hint { font-size: 13px; }
+      .task-status { display: none; }
+      .task.complete .step { color: #355c36; }
+      .task.complete .task-title::after { content: " · Done"; color: #355c36; font-size: 12px; }
+      .lesson { grid-template-columns: 110px 1fr; gap: 7px 14px; padding-inline: 8px; }
+      .lesson-location { grid-column: 2; text-align: left; }
+      .lesson-time { font-size: 13px; }
+      .programme-note { margin-top: 0; }
+      .help { align-items: flex-start; flex-direction: column; gap: 18px; }
+    }
+    @media (max-width: 380px) {
+      .wrap { padding-inline: 16px; }
+      .masthead { align-items: flex-start; flex-direction: column; gap: 3px; }
+      .lesson { grid-template-columns: 1fr; }
+      .lesson-location { grid-column: 1; }
+    }
+    @media print {
+      @page { margin: 15mm; }
+      body { background: white; color: #111; font-size: 10pt; }
+      .wrap { max-width: none; padding: 0; }
+      .skip, nav, .programme-bar, .progress, .done, .footer-actions, .task-status, .task-hint, .task > summary::after { display: none !important; }
+      .hero { grid-template-columns: 1.2fr 1fr; padding-block: 20px; gap: 25px; }
+      h1 { font-size: 33pt; }
+      h2 { font-size: 23pt; }
+      .meeting { background: white; color: #111; border: 1px solid #777; padding: 15px; }
+      .meeting h2 { font-size: 20pt; }
+      .meeting p, .meeting .eyebrow, .meeting p:last-child, .meeting a { color: #111; }
+      .section { padding-block: 22px; }
+      .task { background: white; break-inside: avoid; }
+      .task > summary { padding: 12px 17px; }
+      .task-body { padding: 0 18px 12px 56px; max-width: none; }
+      .task-title { font-size: 12pt; }
+      .button-link { padding: 0; border: 0; background: none; }
+      a { color: #111; text-decoration: underline; }
+      .links { margin-block: 10px; }
+      .note, blockquote { background: #f5f5f5; }
+      .dutch-grid { grid-template-columns: 1fr 1fr; gap: 15px; }
+      .info-card { padding: 15px; break-inside: avoid; }
+      .lesson { grid-template-columns: 110px 1fr 110px; gap: 15px; break-inside: avoid; padding-block: 12px; }
+      .lesson-location { grid-column: auto; text-align: right; }
+      .lesson h4 { font-size: 11pt; }
+      .lesson p, .lesson-location, .lesson-time { font-size: 10pt; }
+      .day > h3 { break-after: avoid; }
+      .help { padding-block: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#preparation">Skip to preparation</a>
+  <div class="wrap">
+    <header>
+      <div class="masthead">
+        <span class="wordmark">HU · Teacher Education</span>
+        <span class="edition">English 1b &amp; Spanish · 2026–2027</span>
+      </div>
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Learning Team · Year 1</p>
+          <h1>Your first week<br>at HU.</h1>
+          <p class="intro">Welcome! I’m Freek, your learning team coach. Use this guide to get ready for class and check where you need to be in your first week.</p>
+        </div>
+        <aside class="meeting" aria-label="Our first Learning Team meeting">
+          <p class="eyebrow">Our first Learning Team meeting</p>
+          <h2>Friday 4 September</h2>
+          <p class="meeting-time">13:00–14:30</p>
+          <p><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.023&amp;source=2026">Room PL97-6.023</a> · with Freek Metsch</p>
+          <p>English 1b and Spanish students meet together.</p>
+        </aside>
+      </div>
+      <nav aria-label="Guide sections">
+        <a href="#preparation">Get ready</a>
+        <a href="#dutch">Dutch lessons</a>
+        <a href="#timetable">Week-1 timetable</a>
+        <a href="#help">Questions</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="programme-bar" id="programme-bar" hidden>
+        <fieldset>
+          <legend>Show information for</legend>
+          <div class="programme-options">
+            <label><input type="radio" name="programme" value="all" checked>Both programmes</label>
+            <label><input type="radio" name="programme" value="english">English 1b</label>
+            <label><input type="radio" name="programme" value="spanish">Spanish</label>
+          </div>
+        </fieldset>
+        <p class="programme-note" id="filter-status" aria-live="polite">Shared classes appear in both programmes.</p>
+      </div>
+
+      <section class="section" id="preparation" aria-labelledby="preparation-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Before your first classes</p>
+            <h2 id="preparation-title">Get ready</h2>
+            <p>Open each step for the instructions. You can tick off the steps as you finish them.</p>
+          </div>
+          <div class="progress" id="progress" hidden>
+            <output id="progress-label" aria-live="polite">0 of 6 steps done</output>
+            <progress id="progress-meter" value="0" max="6" aria-label="Preparation steps completed"></progress>
+          </div>
+        </div>
+
+        <details class="task" id="teams" open>
+          <summary><span class="step">01</span><span><span class="task-title">Join our Learning Team in Microsoft Teams</span><span class="task-hint">Use your HU account and the code in your welcome email.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <div class="task-body">
+            <ol>
+              <li>Open Microsoft Teams and sign in with your HU account.</li>
+              <li>Look for <strong>Join team</strong> or <strong>Join or create a team</strong>. In the newer layout, this is under <strong>New items</strong> above your chats and channels.</li>
+              <li>Choose <strong>Join a team with a code</strong>. Enter the code from your welcome email.</li>
+            </ol>
+            <p>Our team is called <strong>Learning Team - 1b &amp; Spanish (26-27)</strong>. Use the code, not the team name, in the code box.</p>
+            <div class="links"><a class="button-link" href="https://teams.microsoft.com/">Open Microsoft Teams</a></div>
+            <p class="fine">If the buttons look different, follow <a href="https://support.microsoft.com/en-us/teams/teams-channels/use-a-link-or-code-to-join-a-team-in-microsoft-teams">Microsoft’s joining instructions</a>. If Teams shows a pending request, wait for approval.</p>
+            <label class="done"><input type="checkbox" data-complete="teams">I have joined our Learning Team.</label>
+          </div>
+        </details>
+
+        <details class="task" id="canvas">
+          <summary><span class="step">02</span><span><span class="task-title">Find your course pages on Canvas</span><span class="task-hint">Check the course overview and join the pages you need.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <div class="task-body">
+            <p>Canvas is where you find course information and materials. Both English and Spanish students should use the link below to enrol in the <strong>Teacher Education Learning Teams</strong> Canvas course.</p>
+            <div class="links"><a class="button-link" href="https://canvas.hu.nl/enroll/3B9GY8">Enrol in Teacher Education Learning Teams</a></div>
+            <div data-programme="english"><p><strong>English students:</strong> open the <strong>Bachelor English</strong> course overview and use its enrolment links to join <strong>Writing 1</strong>. Check that you can open its course materials.</p><div class="links"><a class="button-link" href="https://canvas.hu.nl/courses/22874">Bachelor English: course overview</a></div></div>
+            <p data-programme="spanish"><strong>Spanish students:</strong> check your Spanish course pages in Canvas as well.</p>
+            <div class="links"><a class="button-link" href="https://canvas.hu.nl/">Open Canvas</a></div>
+            <p class="fine">If you cannot enrol or open a course page, email Freek.</p>
+            <label class="done"><input type="checkbox" data-complete="canvas">I can open the course pages I need.</label>
+          </div>
+        </details>
+
+        <details class="task" id="laptop">
+          <summary><span class="step">03</span><span><span class="task-title">Bring your laptop and set up your apps</span><span class="task-hint">Bring a charged laptop and its charger to school.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <div class="task-body">
+            <p>We recommend installing <strong>Word, PowerPoint and the other Microsoft 365 apps</strong>. You will use them throughout the year.</p>
+            <ol>
+              <li>Open your Microsoft 365 account page and sign in with your HU account.</li>
+              <li>Find the option to install the Microsoft 365 apps. Download and run the installer for your laptop.</li>
+              <li>Open Word and PowerPoint and check that you can sign in with your HU account.</li>
+              <li>Install Microsoft Teams as well. If you cannot find it on your account page, use the separate Teams download below.</li>
+            </ol>
+            <div class="links"><a class="button-link" href="https://portal.office.com/account/?ref=MeControl">Microsoft 365 account and downloads</a><a class="button-link" href="https://www.microsoft.com/en-us/microsoft-teams/download-app">Download Teams</a></div>
+            <p class="fine">If your laptop cannot install these apps, check the browser versions and let Freek know. If the download option is missing, see <a href="https://support.microsoft.com/en-US/Office/lifecycle/officeinstall/download-install-or-reinstall-microsoft-365-or-office-2024-on-a-pc-or-mac">Microsoft’s installation help</a>.</p>
+            <label class="done"><input type="checkbox" data-complete="laptop">My laptop is ready to bring, and I have checked my apps.</label>
+          </div>
+        </details>
+
+        <details class="task" id="printing">
+          <summary><span class="step">04</span><span><span class="task-title">Set up printing at HU</span><span class="task-hint">English students: bring the Writing 1 reader already printed.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <div class="task-body">
+            <div class="note" data-programme="english">
+              <p><strong>For Writing 1:</strong> download the current reader from the Writing 1 Canvas page. Please bring it printed to your first Writing 1 class: <strong>Thursday 3 September, 16:00</strong>.</p>
+              <p>If you plan to print at HU, allow time before class. If you cannot access the reader, contact your Writing 1 teacher.</p>
+            </div>
+            <ol>
+              <li>Read the HU printing instructions below.</li>
+              <li>Sign in to the HU print portal and upload the file you want to print.</li>
+              <li>At an HU printer, sign in with your HU account or a linked card and print your file.</li>
+            </ol>
+            <p>You can use the print portal without installing a printer driver. The HU instructions also explain how to link a card and where to get help.</p>
+            <div class="links"><a class="button-link" href="https://bibliotheek.hu.nl/over-de-bibliotheek/printen/">HU printing instructions</a><a class="button-link" href="https://www.huprinten.hu.nl/">HU print portal</a></div>
+            <label class="done"><input type="checkbox" data-complete="printing">I am ready to print at HU. If I take Writing 1, my reader is printed.</label>
+          </div>
+        </details>
+
+        <details class="task" id="email">
+          <summary><span class="step">05</span><span><span class="task-title">Use HU email and add an automatic signature</span><span class="task-hint">Use your HU email address whenever you contact teachers.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <div class="task-body">
+            <p><strong>From now on, use only your HU email address for communication with teachers.</strong> Add an automatic signature so your teacher can see who you are and which class you are in.</p>
+            <p>Include your name, student number, programme, study mode and class. For example:</p>
+            <blockquote>Charles Dickens, 147894, TEd English full time, class 1b.</blockquote>
+            <p class="fine">This is a fictional example. Replace every detail with your own. If you study Spanish, use <strong>TEd Spanish</strong> and your own class.</p>
+            <ol>
+              <li>Open the signature settings in Outlook. Use Microsoft’s instructions for your version below.</li>
+              <li>Create your signature and select your HU account.</li>
+              <li>Set the signature to appear automatically in <strong>new messages, replies and forwards</strong>.</li>
+              <li>Save it and check it in a new email. Check replies as well.</li>
+            </ol>
+            <div class="links"><a class="button-link" href="https://outlook.office.com/mail/">Open HU email in Outlook</a><a class="button-link" href="https://support.microsoft.com/en-US/Outlook/mail/how-to-add-and-change-an-email-signature-in-outlook">Set up an Outlook signature</a></div>
+            <p class="fine">If you also send email from another app or your phone, check the signature there too.</p>
+            <label class="done"><input type="checkbox" data-complete="email">I use my HU email and have checked my automatic signature.</label>
+          </div>
+        </details>
+
+        <details class="task" id="address">
+          <summary><span class="step">06</span><span><span class="task-title">Check your current postal address in Osiris</span><span class="task-hint">Use the address where you are living now.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <div class="task-body">
+            <p>Open your personal details in Osiris and check your postal address. If it is out of date, update it to the address where you are currently living.</p>
+            <p>If Osiris directs you to Studielink to make the change, update it there and check it again in Osiris afterwards. HU explains that <a href="https://www.internationalhu.com/privacy">changes in Studielink are reflected in Osiris</a>.</p>
+            <div class="links"><a class="button-link" href="https://www.osiris.hu.nl/">Open Osiris</a></div>
+            <p class="fine">Update your address in the student system. Do not post it in the Learning Team chat.</p>
+            <label class="done"><input type="checkbox" data-complete="address">My current postal address is correct in Osiris.</label>
+          </div>
+        </details>
+        <p class="fine" id="storage-note">Your ticks are for your own use. They are not sent to Freek.</p>
+      </section>
+
+      <section class="section" id="dutch" aria-labelledby="dutch-title">
+        <p class="eyebrow">For students learning Dutch</p>
+        <h2 id="dutch-title">Dutch lessons</h2>
+        <p>The Dutch lesson information says that your Dutch must reach at least <strong>A2 by the end of year 2</strong>. Lessons are offered to first- and second-year Teacher Education students during periods A, B and C.</p>
+        <div class="links"><a class="button-link" href="https://canvas.hu.nl/courses/41225/pages/dutch-classes-slash-minor">Dutch classes and minor: Canvas information</a></div>
+        <p class="fine">On 27 August, this Canvas page still showed 2025–2026 lesson dates and rooms. Use it for general information. Check your 2026–2027 timetable and confirm your level group’s room.</p>
+        <div class="dutch-grid">
+          <div class="info-card">
+            <p class="eyebrow">Thursday mornings</p>
+            <h3>09:30–11:00</h3>
+            <p>Choose the group that matches your current Dutch:</p>
+            <ul><li><strong>A0–A1:</strong> absolute beginners.</li><li><strong>A1–A2:</strong> students who already have some Dutch.</li></ul>
+            <p><strong>Tell Freek which group you plan to attend.</strong> If you are unsure of your level, ask.</p>
+          </div>
+          <div class="info-card">
+            <p class="eyebrow">Before you attend</p>
+            <h3>Check your group’s room</h3>
+            <p>The timetable lists <strong>PL97-6.023</strong> and <strong>PL97-6.035</strong> at the same time. These are two Dutch groups, not two consecutive lessons.</p>
+            <p>The supplied information does not say which level is in each room. <strong>Confirm your room with Freek or the Dutch teachers.</strong></p>
+          </div>
+        </div>
+        <details class="more" id="dutch-details">
+          <summary>Attendance, the online licence and the Dutch test</summary>
+          <div>
+            <ul>
+              <li><strong>If you attend:</strong> the teachers ask you to come every week. You need the online <a href="https://www.nt2.nl/nl/product/100-17219_LINK-0-A2">LINK+ 0 &gt; A2 licence</a> for the lessons.</li>
+              <li><strong>If you do not attend:</strong> the slides allow you to take only the test. This does not require buying the lesson licence. You can also arrange Dutch practice elsewhere.</li>
+              <li><strong>The test:</strong> a computer-based reading and listening test takes place at the end of period C, with a resit in period D. During lessons, teachers give feedback on your spoken Dutch.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <section class="section" id="timetable" aria-labelledby="timetable-title">
+        <p class="eyebrow">31 August–6 September 2026</p>
+        <h2 id="timetable-title">Your week-1 timetable</h2>
+        <p class="schedule-note">This is the timetable supplied on <strong>27 August</strong>. Check <a href="https://mijnrooster.hu.nl/">your live HU timetable</a> before travelling. Times and rooms can change.</p>
+        <p class="fine">English group: OAEN-V2-INT-1b · Spanish group: OASP-V2-INT-1. All times are local HU time. Room links open the HU timetable.</p>
+
+        <section class="day" aria-labelledby="tuesday-title">
+          <h3 id="tuesday-title">Tuesday 1 September</h3>
+          <article class="lesson" data-programme="spanish">
+            <div class="lesson-time">09:30–11:30</div>
+            <div><h4>Aspectos Lingüísticos 1</h4><p>Werkcollege 1 · Karin Haan</p><span class="tag spanish">Spanish</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-2.059&amp;source=2026">PL97-2.059</a></div>
+          </article>
+        </section>
+
+        <section class="day" aria-labelledby="thursday-title">
+          <h3 id="thursday-title">Thursday 3 September</h3>
+          <article class="lesson">
+            <div class="lesson-time">09:30–11:00</div>
+            <div>
+              <h4>Dutch lessons, if attending</h4><p>Attend one level group. <a href="#dutch">Check the Dutch lesson information.</a></p><span class="tag">Both programmes</span>
+              <details><summary>Teachers and the two listed rooms</summary><p>Annalies Westerhof: <a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.023&amp;source=2026">PL97-6.023</a><br>Dorien de Lange: <a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.035&amp;source=2026">PL97-6.035</a></p><p>Confirm which room is for your level.</p></details>
+            </div>
+            <div class="lesson-location">Confirm your<br>level group’s room</div>
+          </article>
+          <article class="lesson" data-programme="spanish">
+            <div class="lesson-time">11:00–13:00</div>
+            <div><h4>Aspectos Lingüísticos 1</h4><p>Werkcollege 2 · Karin Haan</p><span class="tag spanish">Spanish</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL101-2.442&amp;source=2026">PL101-2.442</a></div>
+          </article>
+          <article class="lesson" data-programme="english">
+            <div class="lesson-time">11:30–13:30</div>
+            <div><h4>Phonetics</h4><p>Tobey Nelson</p><span class="tag english">English 1b</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL99-2.142&amp;source=2026">PL99-2.142</a></div>
+          </article>
+          <article class="lesson">
+            <div class="lesson-time">14:00–16:00</div>
+            <div><h4>Method. Practice MFL: Design</h4><p>Workshops A · Emma Wiegmans</p><span class="tag">Both programmes</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL99-2.307&amp;source=2026">PL99-2.307</a></div>
+          </article>
+          <article class="lesson" data-programme="english">
+            <div class="lesson-time">16:00–18:00</div>
+            <div><h4>Writing 1</h4><p>Annalies Westerhof · Bring your printed reader.</p><span class="tag english">English 1b</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-7.007&amp;source=2026">PL97-7.007</a></div>
+          </article>
+        </section>
+
+        <section class="day" aria-labelledby="friday-title">
+          <h3 id="friday-title">Friday 4 September</h3>
+          <article class="lesson" data-programme="english">
+            <div class="lesson-time">11:00–13:00</div>
+            <div><h4>Writing 1</h4><p>Annalies Westerhof</p><span class="tag english">English 1b</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.023&amp;source=2026">PL97-6.023</a></div>
+          </article>
+          <article class="lesson ours">
+            <div class="lesson-time">13:00–14:30</div>
+            <div><h4>Learning Team</h4><p>Freek Metsch · Our first meeting together.</p><span class="tag">Both programmes</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.023&amp;source=2026">PL97-6.023</a></div>
+          </article>
+          <article class="lesson">
+            <div class="lesson-time">15:30–17:30</div>
+            <div><h4>Method. Practice MFL: Design</h4><p>Workshops A · Emma Wiegmans</p><span class="tag">Both programmes</span></div>
+            <div class="lesson-location"><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-7.021&amp;source=2026">PL97-7.021</a></div>
+          </article>
+        </section>
+      </section>
+
+      <section class="help" id="help" aria-labelledby="help-title">
+        <div><h2 id="help-title">Something not working?</h2><p>Email me from your HU address. Tell me which step you are trying and what happens. Please include your automatic signature.</p></div>
+        <a class="button-link" href="mailto:freek.metsch@hu.nl">Email Freek</a>
+      </section>
+    </main>
+    <footer>
+      <p>Prepared by Freek Metsch for Learning Team English 1b &amp; Spanish, 2026–2027.</p>
+      <p>Timetable source: HU timetable export, 27 August 2026, 14:44. Dutch information: “Dutch lessons” slides supplied for the introduction. This guide does not update automatically.</p>
+      <div class="footer-actions" id="footer-actions" hidden><button class="quiet-button" type="button" id="print-guide">Print this guide</button><button class="quiet-button" type="button" id="reset-checklist">Reset my ticks</button></div>
+    </footer>
+  </div>
+  <script>
+    (() => {
+      'use strict';
+      const storageKey = 'hu-ted-first-week-2026-v1';
+      const checkboxes = [...document.querySelectorAll('[data-complete]')];
+      const radios = [...document.querySelectorAll('input[name="programme"]')];
+      const note = document.getElementById('storage-note');
+      let state = { programme: 'all', done: {} };
+      let storageAvailable = true;
+      try {
+        const saved = JSON.parse(localStorage.getItem(storageKey));
+        if (saved && ['all', 'english', 'spanish'].includes(saved.programme)) state.programme = saved.programme;
+        if (saved && saved.done && typeof saved.done === 'object') state.done = saved.done;
+        localStorage.setItem(storageKey, JSON.stringify(state));
+      } catch { storageAvailable = false; }
+
+      const save = () => {
+        try { localStorage.setItem(storageKey, JSON.stringify(state)); }
+        catch { storageAvailable = false; }
+        note.textContent = storageAvailable
+          ? 'Your ticks and programme choice stay in this browser. They are not sent to Freek and do not move to another device.'
+          : 'Your ticks work on this page, but this browser cannot save them. They are not sent to Freek.';
+      };
+      const updateProgress = () => {
+        let completed = 0;
+        for (const checkbox of checkboxes) {
+          const done = checkbox.checked;
+          completed += Number(done);
+          const task = checkbox.closest('.task');
+          task.classList.toggle('complete', done);
+          task.querySelector('.task-status').textContent = done ? 'Done' : '';
+        }
+        document.getElementById('progress-label').textContent = `${completed} of ${checkboxes.length} steps done`;
+        document.getElementById('progress-meter').value = completed;
+      };
+      const filter = () => {
+        for (const element of document.querySelectorAll('[data-programme]')) {
+          element.hidden = state.programme !== 'all' && element.dataset.programme !== state.programme;
+        }
+        for (const day of document.querySelectorAll('.day')) {
+          day.hidden = ![...day.querySelectorAll('.lesson')].some(lesson => !lesson.hidden);
+        }
+        const label = state.programme === 'all' ? 'both programmes' : state.programme === 'english' ? 'English 1b' : 'Spanish';
+        document.getElementById('filter-status').textContent = `Showing ${label}, including shared classes.`;
+      };
+      for (const checkbox of checkboxes) {
+        checkbox.checked = state.done[checkbox.dataset.complete] === true;
+        checkbox.addEventListener('change', () => {
+          state.done[checkbox.dataset.complete] = checkbox.checked;
+          updateProgress();
+          save();
+        });
+      }
+      for (const radio of radios) {
+        radio.checked = radio.value === state.programme;
+        radio.addEventListener('change', () => {
+          if (!radio.checked) return;
+          state.programme = radio.value;
+          filter();
+          save();
+        });
+      }
+      document.getElementById('reset-checklist').addEventListener('click', () => {
+        if (!window.confirm('Clear your six preparation ticks? Your programme choice will stay the same.')) return;
+        state.done = {};
+        checkboxes.forEach(checkbox => { checkbox.checked = false; });
+        updateProgress();
+        save();
+      });
+      let detailsToClose = [];
+      window.addEventListener('beforeprint', () => {
+        detailsToClose = [...document.querySelectorAll('details:not([open])')];
+        detailsToClose.forEach(details => { details.open = true; });
+      });
+      window.addEventListener('afterprint', () => {
+        detailsToClose.forEach(details => { details.open = false; });
+        detailsToClose = [];
+      });
+      document.getElementById('print-guide').addEventListener('click', () => window.print());
+      document.getElementById('programme-bar').hidden = false;
+      document.getElementById('progress').hidden = false;
+      document.getElementById('footer-actions').hidden = false;
+      filter();
+      updateProgress();
+      save();
+    })();
+  </script>
+</body>
+</html>
