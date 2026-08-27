@@ -33,42 +33,30 @@
     body { margin: 0; background: var(--paper); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
     a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
     a:hover { text-decoration-thickness: 2px; }
-    button, input { font: inherit; }
+    button, input, select { font: inherit; }
     button, label { -webkit-tap-highlight-color: transparent; }
     :focus-visible { outline: 3px solid #ae4b2d; outline-offset: 5px; }
     .skip { position: absolute; left: 20px; top: -90px; z-index: 10; padding: 10px 18px; background: white; }
     .skip:focus { top: 12px; }
-    .wrap { max-width: 1120px; margin: auto; padding-inline: 32px; }
-    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 24px; border-bottom: 1px solid var(--line); }
-    .wordmark { font-size: 14px; font-weight: 700; letter-spacing: .05em; }
-    .edition { font-size: 13px; color: var(--muted); }
-    .hero { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 64px; padding-block: 58px 48px; }
+    .programme-choice { min-height: 100svh; display: grid; place-content: center; padding: 40px 24px; }
+    .choice-panel { width: min(600px, 100%); margin: auto; }
+    .choice-panel h1 { font-size: clamp(36px, 7vw, 54px); max-width: none; }
+    .choice-panel > p { color: var(--muted); }
+    .choice-options { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; }
+    .choice-options button { min-height: 120px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px; border: 1px solid #b3c0b1; border-top: 4px solid var(--choice-colour); border-radius: 12px; background: var(--white); color: var(--ink); text-align: left; font-size: 22px; font-weight: 650; cursor: pointer; }
+    .choice-options button:hover { background: var(--soft); }
+    .choice-options button:disabled { cursor: wait; opacity: .6; }
+    @media (max-width: 480px) { .choice-options { grid-template-columns: 1fr; gap: 12px; } .choice-options button { min-height: 96px; } }
     .eyebrow { margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
     h1, h2, h3, p { margin-top: 0; }
     h1, h2 { color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
     h1 { font-size: clamp(40px, 5.5vw, 65px); line-height: 1.07; letter-spacing: -.045em; margin-bottom: 24px; }
     h2 { font-size: 36px; line-height: 1.15; letter-spacing: -.025em; margin-bottom: 13px; }
     h3 { font-size: 18px; line-height: 1.4; margin-bottom: 7px; }
-    .intro { max-width: 36em; margin-bottom: 0; color: var(--muted); }
-    .meeting { background: var(--ink); color: #fcfcf2; padding: 30px; border-radius: var(--radius); }
-    .meeting .eyebrow { color: #e6d294; margin-bottom: 16px; }
-    .meeting h2 { color: inherit; font-size: 30px; margin-bottom: 12px; }
-    .meeting-time { font-size: 25px; font-weight: 650; letter-spacing: -.02em; margin-bottom: 10px; }
-    .meeting p:last-child { margin-bottom: 0; color: #d5dfd6; font-size: 14px; }
-    .meeting a { color: #fff0bd; }
     nav { display: flex; flex-wrap: wrap; gap: 10px 26px; border-block: 1px solid var(--line); padding-block: 16px; font-size: 15px; }
     nav a { color: var(--ink); font-weight: 600; text-decoration: none; }
     nav a:hover { text-decoration: underline; }
-    .programme-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 26px; }
-    .programme-bar fieldset { border: 0; margin: 0; padding: 0; }
-    .programme-bar legend { font-weight: 650; font-size: 14px; margin-bottom: 10px; }
-    .programme-options { display: flex; flex-wrap: wrap; gap: 7px; }
-    .programme-options label { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 100px; padding: 8px 16px; font-size: 14px; cursor: pointer; background: var(--white); }
-    .programme-options label:has(input:checked) { background: var(--ink); color: white; border-color: var(--ink); }
-    input[type="radio"], input[type="checkbox"] { accent-color: var(--ink); }
-    .programme-options input { margin: 0; width: 15px; height: 15px; }
-    .programme-options input:checked { accent-color: white; }
-    .programme-note { color: var(--muted); font-size: 13px; margin: 23px 0 0; }
+    input[type="checkbox"] { accent-color: var(--ink); }
     .section { padding-block: 48px; border-bottom: 1px solid var(--line); }
     .section-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 22px; margin-bottom: 24px; }
     .section-heading p { color: var(--muted); margin-bottom: 0; max-width: 44em; }
@@ -134,10 +122,7 @@
     .quiet-button { border: 1px solid var(--line); border-radius: 7px; background: transparent; color: var(--ink); font-size: 13px; padding: 9px 14px; cursor: pointer; }
     .footer-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     @media (max-width: 760px) {
-      .wrap { padding-inline: 22px; }
-      .hero { grid-template-columns: 1fr; gap: 28px; padding-block: 34px; }
       h1 { max-width: 9em; }
-      .meeting { padding: 25px; }
       .section { padding-block: 35px; }
       .dutch-grid { grid-template-columns: 1fr; }
       .section-heading { flex-direction: column; gap: 15px; }
@@ -154,26 +139,17 @@
       .lesson { grid-template-columns: 110px 1fr; gap: 7px 14px; padding-inline: 8px; }
       .lesson-location { grid-column: 2; text-align: left; }
       .lesson-time { font-size: 13px; }
-      .programme-note { margin-top: 0; }
       .help { align-items: flex-start; flex-direction: column; gap: 18px; }
     }
     @media (max-width: 380px) {
-      .wrap { padding-inline: 16px; }
-      .masthead { align-items: flex-start; flex-direction: column; gap: 3px; }
       .lesson { grid-template-columns: 1fr; }
       .lesson-location { grid-column: 1; }
     }
     @media print {
       @page { margin: 15mm; }
       body { background: white; color: #111; font-size: 10pt; }
-      .wrap { max-width: none; padding: 0; }
-      .skip, nav, .programme-bar, .progress, .done, .footer-actions, .task-status, .task-hint, .task > summary::after { display: none !important; }
-      .hero { grid-template-columns: 1.2fr 1fr; padding-block: 20px; gap: 25px; }
       h1 { font-size: 33pt; }
       h2 { font-size: 23pt; }
-      .meeting { background: white; color: #111; border: 1px solid #777; padding: 15px; }
-      .meeting h2 { font-size: 20pt; }
-      .meeting p, .meeting .eyebrow, .meeting p:last-child, .meeting a { color: #111; }
       .section { padding-block: 22px; }
       .task { background: white; break-inside: avoid; }
       .task > summary { padding: 12px 17px; }
@@ -192,51 +168,146 @@
       .day > h3 { break-after: avoid; }
       .help { padding-block: 20px; }
     }
+
+    * { box-sizing:border-box; }
+    [hidden] { display:none !important; }
+    body { margin:0; padding:0 0 36px; color:#203b39; background:#f7f5ef; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    button,select,input { font:inherit; }
+    button,select { cursor:pointer; }
+    button,a,input,select { touch-action:manipulation; }
+    :focus-visible { outline:3px solid #a13e26; outline-offset:4px; }
+    a { color:#203b39; text-underline-offset:3px; }
+    h1,h2,h3,p { margin:0; }
+    h1 { font:700 34px/1.1 system-ui,sans-serif; letter-spacing:-.04em; }
+    h2 { font:650 22px/1.25 system-ui,sans-serif; letter-spacing:-.025em; }
+    h3 { font-size:17px; }
+    .shell { max-width:1160px; padding:0 26px; margin:auto; }
+    .programme-choice { min-height:100svh; display:grid; place-content:center; padding:40px 24px; }
+    .choice-panel { width:min(600px,100%); margin:auto; }
+    .choice-panel h1 { font-size:clamp(36px,7vw,54px); margin-bottom:20px; }
+    .choice-panel > p { color:#5d6862; }
+    .choice-options { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:28px; }
+    .choice-options button { min-height:120px; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:24px; border:1px solid #b3c0b1; border-top:4px solid var(--choice-colour); border-radius:12px; background:#fffefa; color:#203b39; text-align:left; font-size:22px; font-weight:650; }
+    .choice-options button:hover { background:#edf0e6; }
+    .choice-options button:disabled { cursor:wait; opacity:.6; }
+    @media(max-width:480px) { .choice-options { grid-template-columns:1fr; gap:12px; } .choice-options button { min-height:96px; } }
+    .topline { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:25px 0 20px; border-bottom:1px solid #d8ddd2; }
+    .kicker { font-size:12px; color:#66706a; margin-bottom:7px; }
+    .programme { display:flex; align-items:center; flex-wrap:wrap; gap:8px; font-size:13px; }
+    .programme select { max-width:100%; padding:9px; border:1px solid #bdc7b6; border-radius:7px; background:white; color:#203b39; }
+    .meet-strip { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px 20px; margin:18px 0; padding:13px 18px; border-radius:9px; background:#203b39; color:#fffdf2; font-size:14px; }
+    .meet-strip a { color:#fff0bd; }
+    .meet-strip strong { color:inherit; }
+    .site-tabs { display:flex; gap:4px; padding:0; border:0; margin:0 0 24px; }
+    .site-tabs button { padding:10px 17px; border:0; border-radius:7px; background:transparent; color:#586660; }
+    .site-tabs button.active { background:#e4e9de; color:#203b39; font-weight:700; }
+    .section-top { display:flex; justify-content:space-between; gap:16px; align-items:center; margin-bottom:18px; }
+    .section-top p { font-size:13px; color:#627166; }
+    .app-badge { display:flex; align-items:center; justify-content:center; width:44px; height:44px; flex-shrink:0; border-radius:10px; background:var(--tint); color:var(--service); font-size:17px; font-weight:800; letter-spacing:-.04em; }
+    .task-check { display:flex; align-items:center; gap:6px; color:#637168; font-size:12px; cursor:pointer; }
+    .task-check input { accent-color:#203b39; width:17px; height:17px; margin:0; }
+    .short-copy { color:#54635b; font-size:14px; line-height:1.5; }
+    .task-actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:18px; }
+    .launch { display:inline-flex; align-items:center; justify-content:center; padding:9px 13px; font-weight:650; font-size:13px; color:#fff; background:var(--service,#203b39); border:1px solid transparent; border-radius:7px; text-decoration:none; }
+    .launch:hover { filter:brightness(.92); }
+    .help-button { border:0; background:transparent; padding:7px 0; color:#42564a; font-size:13px; text-decoration:underline; text-underline-offset:3px; }
+    .complete { background:#f0f4e9; }
+    .dutch-strip { margin-top:18px; display:flex; align-items:center; justify-content:space-between; gap:20px; background:#e7ece1; padding:16px 19px; border-radius:9px; }
+    .dutch-strip p { font-size:13px; color:#53634e; margin-top:3px; }
+    .quiet-button { flex-shrink:0; border:1px solid #b7c5ab; color:#203b39; background:white; border-radius:7px; padding:9px 13px; font-size:13px; }
+    .student-footer { margin:20px 0 0; font-size:12px; color:#657367; }
+    .focus-grid { display:grid; grid-template-columns:250px minmax(0,1fr); gap:28px; }
+    .focus-rail { display:flex; flex-direction:column; gap:5px; }
+    .focus-rail button { display:flex; gap:12px; align-items:center; padding:13px 12px; text-align:left; border:1px solid transparent; border-radius:9px; background:transparent; color:#526359; font-size:14px; }
+    .focus-rail button.active { border-color:#c8d4bd; background:#e4ebdc; color:#203b39; font-weight:700; }
+    .focus-rail .app-badge { width:30px; height:30px; font-size:12px; border-radius:6px; }
+    .focus-panel { min-height:358px; padding:32px; border:1px solid #d8ddd2; border-radius:14px; background:white; border-top:5px solid var(--service); }
+    .focus-panel .app-badge { width:56px; height:56px; font-size:23px; margin-bottom:24px; }
+    .focus-panel h2 { font-size:32px; margin-bottom:14px; }
+    .focus-panel .short-copy { font-size:18px; max-width:31em; }
+    .focus-panel .task-actions { margin-block:27px; }
+    .focus-controls { display:flex; justify-content:space-between; gap:10px; align-items:center; border-top:1px solid #d8ddd2; padding-top:20px; }
+    .full-week { max-width:860px; margin:auto; }
+    .full-week .day { margin-top:24px; }
+    .full-week .lesson { padding-block:14px; }
+    dialog { width:min(740px,calc(100% - 32px)); max-height:85vh; overflow:auto; border:1px solid #bac6b0; border-radius:15px; background:#fffefa; padding:26px; color:#203b39; }
+    dialog::backdrop { background:#0d2428aa; }
+    .dialog-top { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:20px; }
+    .dialog-top button { border:1px solid #bdc7b6; border-radius:6px; padding:7px 12px; background:white; color:#203b39; }
+    #dialog-copy .task-body { max-width:none; padding:0; }
+    #dialog-copy .section { padding:0; border:0; }
+    #dialog-copy h2 { font-size:24px; margin-bottom:15px; }
+    #dialog-copy .dutch-grid { grid-template-columns:1fr; }
+    #dialog-copy .info-card { padding:18px; }
+    #dialog-copy .info-card p { margin-bottom:12px; }
+    @media(max-width:950px) {
+      .focus-grid { grid-template-columns:205px minmax(0,1fr); gap:17px; }
+    }
+    @media(max-width:650px) {
+      .shell { padding:0 17px; }
+      .topline { align-items:flex-start; flex-direction:column; gap:14px; padding-block:18px; }
+      h1 { font-size:29px; }
+      .meet-strip { font-size:12px; padding:12px; }
+      .site-tabs { margin-bottom:20px; }
+      .site-tabs button { padding:9px 12px; font-size:13px; }
+      .app-badge { width:33px; height:33px; font-size:13px; border-radius:7px; }
+      .task-check { font-size:11px; }
+      .task-actions { gap:7px; margin-top:13px; }
+      .launch { padding:8px 9px; font-size:12px; }
+      .help-button { font-size:12px; }
+      .dutch-strip { align-items:flex-start; flex-direction:column; gap:10px; }
+      .focus-grid { grid-template-columns:1fr; }
+      .focus-rail { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; }
+      .focus-rail button { flex-direction:column; align-items:flex-start; gap:6px; padding:10px; font-size:11px; }
+      .focus-panel { padding:24px; }
+      .focus-panel h2 { font-size:29px; }
+      .focus-panel .short-copy { font-size:16px; }
+      .full-week .lesson { grid-template-columns:100px minmax(0,1fr); }
+      .full-week .lesson-location { grid-column:2; text-align:left; }
+    }
+
+    #content { min-height:400px; }
+    #content .section { padding:0; border:0; }
+    .focus-rail { border:0; padding:0; }
+    .focus-rail button { min-width:0; }
+    .focus-controls { flex-wrap:wrap; }
+    .student-footer { padding:24px 0; border-top:1px solid #d8ddd2; }
+    .student-footer p { margin-bottom:8px; }
+    .student-footer .footer-actions { margin:12px 0; }
+    #guide-title:focus, #active-task-title:focus { outline:none; }
+    @media print {
+      body { padding:0; font-size:10pt; background:white; }
+      .shell { max-width:none; padding:0; }
+      #content, .site-tabs, .programme, .footer-actions, dialog, .skip, .done, #saved-state-note { display:none !important; }
+      #reference-content[hidden] { display:block !important; }
+      .topline { padding:0 0 12px; }
+      .topline h1 { font-size:25pt; }
+      .meet-strip { color:#111; border:1px solid #777; background:white; }
+      .meet-strip a { color:#111; }
+      .student-footer { padding:15px 0 0; }
+    }
   </style>
 </head>
 <body>
-  <a class="skip" href="#preparation">Skip to preparation</a>
-  <div class="wrap">
-    <header>
-      <div class="masthead">
-        <span class="wordmark">HU · Teacher Education</span>
-        <span class="edition">English 1b &amp; Spanish · 2026–2027</span>
+  <main class="programme-choice" id="programme-choice" aria-labelledby="choice-title">
+    <div class="choice-panel">
+      <p class="eyebrow">HU · Teacher Education · 2026–2027</p>
+      <h1 id="choice-title">Choose your programme</h1>
+      <p>See your preparation tasks and first-week timetable.</p>
+      <div class="choice-options">
+        <button type="button" data-choose-programme="english" style="--choice-colour:#2a6593">English 1b <span aria-hidden="true">→</span></button>
+        <button type="button" data-choose-programme="spanish" style="--choice-colour:#a13e26">Spanish <span aria-hidden="true">→</span></button>
       </div>
-      <div class="hero">
-        <div>
-          <p class="eyebrow">Learning Team · Year 1</p>
-          <h1>Your first week<br>at HU.</h1>
-          <p class="intro">Welcome! I’m Freek, your learning team coach. Use this guide to get ready for class and check where you need to be in your first week.</p>
-        </div>
-        <aside class="meeting" aria-label="Our first Learning Team meeting">
-          <p class="eyebrow">Our first Learning Team meeting</p>
-          <h2>Friday 4 September</h2>
-          <p class="meeting-time">13:00–14:30</p>
-          <p><a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.023&amp;source=2026">Room PL97-6.023</a> · with Freek Metsch</p>
-          <p>English 1b and Spanish students meet together.</p>
-        </aside>
-      </div>
-      <nav aria-label="Guide sections">
-        <a href="#preparation">Get ready</a>
-        <a href="#dutch">Dutch lessons</a>
-        <a href="#timetable">Week-1 timetable</a>
-        <a href="#help">Questions</a>
-      </nav>
-    </header>
-
-    <main>
-      <div class="programme-bar" id="programme-bar" hidden>
-        <fieldset>
-          <legend>Show information for</legend>
-          <div class="programme-options">
-            <label><input type="radio" name="programme" value="all" checked>Both programmes</label>
-            <label><input type="radio" name="programme" value="english">English 1b</label>
-            <label><input type="radio" name="programme" value="spanish">Spanish</label>
-          </div>
-        </fieldset>
-        <p class="programme-note" id="filter-status" aria-live="polite">Shared classes appear in both programmes.</p>
-      </div>
-
+    </div>
+  </main>
+  <noscript><style>#programme-choice, #content, .site-tabs, .programme { display:none !important; } #guide[hidden], #reference-content[hidden] { display:block !important; }</style><p class="shell">JavaScript is off, so this guide shows both programmes.</p></noscript>
+  <div class="shell" id="guide" hidden>
+    <a class="skip" href="#content">Skip to preparation</a>
+    <header class="topline"><div><p class="kicker">HU · Teacher Education · 2026–2027</p><h1 id="guide-title" tabindex="-1">Your first week</h1></div><label class="programme">Your programme <select id="programme"><option value="english">English 1b</option><option value="spanish">Spanish</option></select></label></header>
+    <div class="meet-strip"><strong>Learning Team · Friday 4 September</strong><span>13:00–14:30 · <a href="https://mijnrooster.hu.nl/entity?type=location&amp;key=PL97-6.023&amp;source=2026" target="_blank" rel="noreferrer">PL97-6.023</a> · Freek Metsch</span></div>
+    <nav class="site-tabs" aria-label="Guide sections"><button type="button" data-page="prepare" class="active" aria-pressed="true">Get ready</button><button type="button" data-page="week" aria-pressed="false">Week 1</button><button type="button" data-page="dutch" aria-pressed="false">Dutch lessons</button></nav>
+    <main id="content"></main>
+    <div id="reference-content" hidden>
       <section class="section" id="preparation" aria-labelledby="preparation-title">
         <div class="section-heading">
           <div>
@@ -266,15 +337,18 @@
         </details>
 
         <details class="task" id="canvas">
-          <summary><span class="step">02</span><span><span class="task-title">Find your course pages on Canvas</span><span class="task-hint">Check the course overview and join the pages you need.</span></span><span class="task-status" aria-hidden="true"></span></summary>
+          <summary><span class="step">02</span><span><span class="task-title">Enrol in all your courses on Canvas</span><span class="task-hint">Enrol in every course on your timetable.</span></span><span class="task-status" aria-hidden="true"></span></summary>
           <div class="task-body">
-            <p>Canvas is where you find course information and materials. Both English and Spanish students should use the link below to enrol in the <strong>Teacher Education Learning Teams</strong> Canvas course.</p>
+            <p><strong>Enrol in Canvas for every course on your timetable.</strong> Open your programme’s course overview and use its course enrolment links.</p>
+            <div class="links">
+              <a class="button-link" data-programme="english" href="https://canvas.hu.nl/courses/22874">English course overview</a>
+              <a class="button-link" data-programme="spanish" href="https://canvas.hu.nl/courses/14144">Spanish course overview</a>
+            </div>
+            <p>Both programmes also need to join the shared <strong>Teacher Education Learning Teams</strong> Canvas course.</p>
             <div class="links"><a class="button-link" href="https://canvas.hu.nl/enroll/3B9GY8">Enrol in Teacher Education Learning Teams</a></div>
-            <div data-programme="english"><p><strong>English students:</strong> open the <strong>Bachelor English</strong> course overview and use its enrolment links to join <strong>Writing 1</strong>. Check that you can open its course materials.</p><div class="links"><a class="button-link" href="https://canvas.hu.nl/courses/22874">Bachelor English: course overview</a></div></div>
-            <p data-programme="spanish"><strong>Spanish students:</strong> check your Spanish course pages in Canvas as well.</p>
-            <div class="links"><a class="button-link" href="https://canvas.hu.nl/">Open Canvas</a></div>
+            <p>Check that you can open each course and its materials.</p>
             <p class="fine">If you cannot enrol or open a course page, email Freek.</p>
-            <label class="done"><input type="checkbox" data-complete="canvas">I can open the course pages I need.</label>
+            <label class="done"><input type="checkbox" data-complete="canvas">I have enrolled in all my timetable courses on Canvas.</label>
           </div>
         </details>
 
@@ -341,7 +415,6 @@
             <label class="done"><input type="checkbox" data-complete="address">My current postal address is correct in Osiris.</label>
           </div>
         </details>
-        <p class="fine" id="storage-note">Your ticks are for your own use. They are not sent to Freek.</p>
       </section>
 
       <section class="section" id="dutch" aria-labelledby="dutch-title">
@@ -448,86 +521,170 @@
         <div><h2 id="help-title">Something not working?</h2><p>Email me from your HU address. Tell me which step you are trying and what happens. Please include your automatic signature.</p></div>
         <a class="button-link" href="mailto:freek.metsch@hu.nl">Email Freek</a>
       </section>
-    </main>
-    <footer>
-      <p>Prepared by Freek Metsch for Learning Team English 1b &amp; Spanish, 2026–2027.</p>
-      <p>Timetable source: HU timetable export, 27 August 2026, 14:44. Dutch information: “Dutch lessons” slides supplied for the introduction. This guide does not update automatically.</p>
+    </div>
+    <footer class="student-footer">
+      <p>Need help? <a href="mailto:freek.metsch@hu.nl">Email Freek</a> from your HU address.</p>
       <div class="footer-actions" id="footer-actions" hidden><button class="quiet-button" type="button" id="print-guide">Print this guide</button><button class="quiet-button" type="button" id="reset-checklist">Reset my ticks</button></div>
+      <p id="saved-state-note">Your ticks are for your own use. They are not sent to Freek.</p>
+      <p>Prepared by Freek Metsch for English 1b &amp; Spanish, 2026–2027. Timetable exported on 27 August 2026. <a href="https://mijnrooster.hu.nl/" target="_blank" rel="noreferrer">Check your live timetable.</a></p>
     </footer>
   </div>
+  <dialog id="help-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><h2 id="dialog-title">Help</h2><button type="button" id="close-dialog">Close</button></div><div id="dialog-copy"></div></dialog>
   <script>
     (() => {
       'use strict';
+      const tasks = [
+        { id:'teams', title:'Join Teams', badge:'T', colour:'#6252a0', tint:'#eee8f8', short:'Join our class team with the code in your welcome email.', action:'Open Teams', href:'https://teams.microsoft.com/' },
+        { id:'canvas', title:'Enrol in all your courses', badge:'C', colour:'#b54535', tint:'#fbe7e0', short:'Enrol in Canvas for every course on your timetable, including Learning Teams.', action:'English courses', href:'https://canvas.hu.nl/courses/22874', spanishAction:'Spanish courses', spanishHref:'https://canvas.hu.nl/courses/14144' },
+        { id:'laptop', title:'Prepare your laptop', badge:'365', colour:'#2a6593', tint:'#e1edf7', short:'Bring a laptop and charger. We recommend installing Word, PowerPoint and Teams.', action:'Get the apps', href:'https://portal.office.com/account/?ref=MeControl' },
+        { id:'printing', title:'Prepare to print', badge:'P', colour:'#916026', tint:'#f6ecd7', short:'English: bring the Writing 1 reader printed by Thursday 3 September, 16:00.', spanish:'Check how to print course materials at HU.', action:'HU printing', href:'https://bibliotheek.hu.nl/over-de-bibliotheek/printen/' },
+        { id:'email', title:'Set up HU email', badge:'@', colour:'#266685', tint:'#e3f0f5', short:'Use only HU email. Add your name, student number, programme and class automatically.', action:'Open Outlook', href:'https://outlook.office.com/mail/' },
+        { id:'address', title:'Update your address', badge:'O', colour:'#3a744e', tint:'#e4efdf', short:'Check that Osiris has the postal address where you live now.', action:'Open Osiris', href:'https://www.osiris.hu.nl/' }
+      ];
       const storageKey = 'hu-ted-first-week-2026-v1';
-      const checkboxes = [...document.querySelectorAll('[data-complete]')];
-      const radios = [...document.querySelectorAll('input[name="programme"]')];
-      const note = document.getElementById('storage-note');
-      let state = { programme: 'all', done: {} };
+      const reference = document.getElementById('reference-content');
+      const main = document.getElementById('content');
+      const guide = document.getElementById('guide');
+      const choice = document.getElementById('programme-choice');
+      const programmeSelect = document.getElementById('programme');
+      const dialog = document.getElementById('help-dialog');
+      const state = { programme: null, done: {} };
+      let activeTask = 0;
+      let page = 'prepare';
       let storageAvailable = true;
       try {
         const saved = JSON.parse(localStorage.getItem(storageKey));
-        if (saved && ['all', 'english', 'spanish'].includes(saved.programme)) state.programme = saved.programme;
-        if (saved && saved.done && typeof saved.done === 'object') state.done = saved.done;
-        localStorage.setItem(storageKey, JSON.stringify(state));
+        if (saved && ['english', 'spanish'].includes(saved.programme)) state.programme = saved.programme;
+        for (const task of tasks) state.done[task.id] = saved?.done?.[task.id] === true;
       } catch { storageAvailable = false; }
 
-      const save = () => {
+      function save() {
         try { localStorage.setItem(storageKey, JSON.stringify(state)); }
         catch { storageAvailable = false; }
-        note.textContent = storageAvailable
-          ? 'Your ticks and programme choice stay in this browser. They are not sent to Freek and do not move to another device.'
-          : 'Your ticks work on this page, but this browser cannot save them. They are not sent to Freek.';
-      };
-      const updateProgress = () => {
-        let completed = 0;
-        for (const checkbox of checkboxes) {
-          const done = checkbox.checked;
-          completed += Number(done);
-          const task = checkbox.closest('.task');
-          task.classList.toggle('complete', done);
-          task.querySelector('.task-status').textContent = done ? 'Done' : '';
-        }
-        document.getElementById('progress-label').textContent = `${completed} of ${checkboxes.length} steps done`;
-        document.getElementById('progress-meter').value = completed;
-      };
-      const filter = () => {
-        for (const element of document.querySelectorAll('[data-programme]')) {
-          element.hidden = state.programme !== 'all' && element.dataset.programme !== state.programme;
-        }
-        for (const day of document.querySelectorAll('.day')) {
+        document.getElementById('saved-state-note').textContent = storageAvailable
+          ? 'Your ticks and programme choice stay in this browser. They are not sent to Freek.'
+          : 'This browser cannot save your ticks or programme choice. They work until you close or reload this page.';
+      }
+      function filterContent(root) {
+        root.querySelectorAll('[data-programme]').forEach(element => {
+          element.hidden = element.dataset.programme !== state.programme;
+        });
+        root.querySelectorAll('.day').forEach(day => {
           day.hidden = ![...day.querySelectorAll('.lesson')].some(lesson => !lesson.hidden);
+        });
+      }
+      function cloneContent(selector) {
+        const clone = reference.querySelector(selector).cloneNode(true);
+        clone.querySelectorAll('.done, .progress').forEach(element => element.remove());
+        for (const element of [clone, ...clone.querySelectorAll('[id], [aria-labelledby]')]) {
+          element.removeAttribute('id');
+          element.removeAttribute('aria-labelledby');
         }
-        const label = state.programme === 'all' ? 'both programmes' : state.programme === 'english' ? 'English 1b' : 'Spanish';
-        document.getElementById('filter-status').textContent = `Showing ${label}, including shared classes.`;
-      };
-      for (const checkbox of checkboxes) {
-        checkbox.checked = state.done[checkbox.dataset.complete] === true;
-        checkbox.addEventListener('change', () => {
-          state.done[checkbox.dataset.complete] = checkbox.checked;
-          updateProgress();
-          save();
+        clone.querySelectorAll('a[href^="http"]').forEach(link => {
+          link.target = '_blank';
+          link.rel = 'noreferrer';
         });
+        filterContent(clone);
+        return clone;
       }
-      for (const radio of radios) {
-        radio.checked = radio.value === state.programme;
-        radio.addEventListener('change', () => {
-          if (!radio.checked) return;
-          state.programme = radio.value;
-          filter();
-          save();
+      const styles = task => '--service:' + task.colour + ';--tint:' + task.tint;
+      const badge = task => '<span class="app-badge" aria-hidden="true">' + task.badge + '</span>';
+      function actions(task) {
+        const spanish = state.programme === 'spanish';
+        const href = spanish && task.spanishHref ? task.spanishHref : task.href;
+        const label = spanish && task.spanishAction ? task.spanishAction : task.action;
+        const shared = task.id === 'canvas' ? '<a class="help-button" href="https://canvas.hu.nl/enroll/3B9GY8" target="_blank" rel="noreferrer">Learning Teams enrolment</a>' : '';
+        return '<div class="task-actions"><a class="launch" href="' + href + '" target="_blank" rel="noreferrer">' + label + '</a>' + shared + '<button class="help-button" type="button" data-help="' + task.id + '">How to</button></div>';
+      }
+      function render() {
+        document.querySelectorAll('[data-page]').forEach(button => {
+          const selected = button.dataset.page === page;
+          button.classList.toggle('active', selected);
+          button.setAttribute('aria-pressed', String(selected));
         });
+        if (page !== 'prepare') {
+          const clone = cloneContent(page === 'week' ? '#timetable' : '#dutch');
+          if (page === 'week') clone.classList.add('full-week');
+          main.replaceChildren(clone);
+          return;
+        }
+        const task = tasks[activeTask];
+        const completed = tasks.filter(item => state.done[item.id]).length;
+        const copy = state.programme === 'spanish' && task.spanish ? task.spanish : task.short;
+        const rail = tasks.map((item, index) => '<button type="button" data-step="' + index + '" class="' + (index === activeTask ? 'active' : '') + '" ' + (index === activeTask ? 'aria-current="step"' : '') + ' style="' + styles(item) + '">' + badge(item) + '<span>' + item.title + (state.done[item.id] ? ' · Done' : '') + '</span></button>').join('');
+        main.innerHTML =
+          '<div class="section-top"><h2>Before your first classes</h2><p aria-live="polite">' + completed + ' of ' + tasks.length + ' done</p></div>' +
+          '<div class="focus-grid"><nav class="focus-rail" aria-label="Preparation tasks">' + rail + '</nav>' +
+          '<section class="focus-panel" style="' + styles(task) + '" aria-labelledby="active-task-title">' +
+          badge(task) + '<p class="kicker">Task ' + (activeTask + 1) + ' of ' + tasks.length + '</p>' +
+          '<h2 id="active-task-title" tabindex="-1">' + task.title + '</h2><p class="short-copy">' + copy + '</p>' + actions(task) +
+          '<div class="focus-controls"><label class="task-check"><input type="checkbox" data-done="' + task.id + '" ' + (state.done[task.id] ? 'checked' : '') + '>Done</label>' +
+          '<button type="button" class="quiet-button" data-step="' + ((activeTask + 1) % tasks.length) + '">' + (activeTask === tasks.length - 1 ? 'Back to the first task' : 'Next task') + '</button></div></section></div>' +
+          '<aside class="dutch-strip"><div><strong>Learning Dutch?</strong><p>Thursday 09:30–11:00 · Tell Freek your level and confirm your room.</p></div><button class="quiet-button" data-help="dutch" type="button">Dutch lesson details</button></aside>';
       }
+      function showGuide() {
+        programmeSelect.value = state.programme;
+        filterContent(reference);
+        render();
+        choice.hidden = true;
+        guide.hidden = false;
+      }
+      document.querySelectorAll('[data-choose-programme]').forEach(button => {
+        button.addEventListener('click', () => {
+          state.programme = button.dataset.chooseProgramme;
+          showGuide();
+          save();
+          document.getElementById('guide-title').focus({ preventScroll: true });
+          window.scrollTo(0, 0);
+        });
+      });
+      programmeSelect.addEventListener('change', () => {
+        state.programme = programmeSelect.value;
+        filterContent(reference);
+        render();
+        save();
+      });
+      document.addEventListener('click', event => {
+        const target = event.target.closest('button, a');
+        if (!target || !state.programme) return;
+        if (target.dataset.page || target.getAttribute('href') === '#dutch') {
+          event.preventDefault();
+          page = target.dataset.page || 'dutch';
+          render();
+        }
+        if (target.dataset.step !== undefined) {
+          activeTask = Number(target.dataset.step);
+          render();
+          document.getElementById('active-task-title').focus({ preventScroll: true });
+        }
+        if (target.dataset.help) {
+          const id = target.dataset.help;
+          const task = tasks.find(item => item.id === id);
+          const clone = cloneContent(id === 'dutch' ? '#dutch' : '#' + id + ' .task-body');
+          document.getElementById('dialog-title').textContent = task ? task.title : 'Dutch lessons';
+          document.getElementById('dialog-copy').replaceChildren(clone);
+          dialog.showModal();
+        }
+      });
+      main.addEventListener('change', event => {
+        const id = event.target.dataset.done;
+        if (!id) return;
+        state.done[id] = event.target.checked;
+        save();
+        render();
+        main.querySelector('[data-done]').focus({ preventScroll: true });
+      });
+      document.getElementById('close-dialog').addEventListener('click', () => dialog.close());
       document.getElementById('reset-checklist').addEventListener('click', () => {
         if (!window.confirm('Clear your six preparation ticks? Your programme choice will stay the same.')) return;
         state.done = {};
-        checkboxes.forEach(checkbox => { checkbox.checked = false; });
-        updateProgress();
+        render();
         save();
       });
       let detailsToClose = null;
       window.addEventListener('beforeprint', () => {
         if (detailsToClose !== null) return;
-        detailsToClose = [...document.querySelectorAll('details:not([open])')];
+        detailsToClose = [...reference.querySelectorAll('details:not([open])')];
         detailsToClose.forEach(details => { details.open = true; });
       });
       window.addEventListener('afterprint', () => {
@@ -536,11 +693,8 @@
         detailsToClose = null;
       });
       document.getElementById('print-guide').addEventListener('click', () => window.print());
-      document.getElementById('programme-bar').hidden = false;
-      document.getElementById('progress').hidden = false;
       document.getElementById('footer-actions').hidden = false;
-      filter();
-      updateProgress();
+      if (state.programme) showGuide();
       save();
     })();
   </script>
