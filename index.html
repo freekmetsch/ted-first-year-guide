@@ -524,14 +524,16 @@
         updateProgress();
         save();
       });
-      let detailsToClose = [];
+      let detailsToClose = null;
       window.addEventListener('beforeprint', () => {
+        if (detailsToClose !== null) return;
         detailsToClose = [...document.querySelectorAll('details:not([open])')];
         detailsToClose.forEach(details => { details.open = true; });
       });
       window.addEventListener('afterprint', () => {
+        if (detailsToClose === null) return;
         detailsToClose.forEach(details => { details.open = false; });
-        detailsToClose = [];
+        detailsToClose = null;
       });
       document.getElementById('print-guide').addEventListener('click', () => window.print());
       document.getElementById('programme-bar').hidden = false;
